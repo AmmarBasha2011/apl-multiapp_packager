@@ -1,0 +1,20 @@
+{
+  "name": "multiapp_packager",
+  "package": "multiapp-packager",
+  "version": "1.0.0",
+  "title": "مكتبة multiapp_packager — مكتبة multiapp_packager للغة APL للغة APL",
+  "description": "مكتبة multiapp_packager للغة APL. كلمات عربية للغة APL تلف حزمة multiapp_packager.",
+  "entry": "multiapp_packager_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "multiapp-packager"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "multiapp_packager"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-multiapp_packager"
+}
