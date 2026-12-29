@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة multiapp_packager للغة APL
 
 مكتبة multiapp_packager للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `multiapp_packager`.
